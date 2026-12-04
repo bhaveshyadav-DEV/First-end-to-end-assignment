@@ -1,0 +1,14 @@
+{
+  "hit_rate_at_5": 0.5556,
+  "mrr": 0.5278,
+  "n_questions": 18,
+  "mlflow_experiment_id": "1604008803615029",
+  "eval_run_id": "2cbe54e9b6124bdda7575e2a13c46029",
+  "judges_status": "ran",
+  "judges": {
+    "relevance_to_query/mean": 0.7222,
+    "correctness/mean": 0.6111,
+    "retrieval_groundedness/mean": 0.6111,
+    "safety/mean": 1.0
+  }
+}

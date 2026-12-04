@@ -1,0 +1,13 @@
+{
+  "trace_id": "tr-3503381f95b2d57709f1254eb0c9c85c",
+  "tool_calls": [
+    {
+      "name": "lookup_claim",
+      "args": {
+        "claim_id": "CLM-10042"
+      }
+    }
+  ],
+  "final_answer": "The status of claim CLM-10042 is \"approved\".",
+  "cited_chunk_ids": []
+}
